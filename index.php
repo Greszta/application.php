@@ -354,6 +354,7 @@ function e($text) {
                 <?php endif; ?>
             </p>
         </div>
+        <span>Patrik Greszta</span>
     </div>
 
     <!-- Scripts JavaScript -->
